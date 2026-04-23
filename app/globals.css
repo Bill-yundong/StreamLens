@@ -1,0 +1,119 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #0a0a0a;
+  --foreground: #ededed;
+  --card: #111827;
+  --card-foreground: #f9fafb;
+  --card-hover: #1f2937;
+  --border: #374151;
+  --primary: #3b82f6;
+  --primary-hover: #2563eb;
+  --primary-foreground: #ffffff;
+  --secondary: #1f2937;
+  --secondary-foreground: #f9fafb;
+  --accent: #8b5cf6;
+  --accent-foreground: #ffffff;
+  --muted: #111827;
+  --muted-foreground: #9ca3af;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --success: #10b981;
+  --success-foreground: #ffffff;
+  --ring: #3b82f6;
+  --input: #1f2937;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .bg-theme-background {
+    background-color: var(--background);
+  }
+  
+  .bg-theme-card {
+    background-color: var(--card);
+  }
+  
+  .bg-theme-card-hover {
+    background-color: var(--card-hover);
+  }
+  
+  .bg-theme-primary {
+    background-color: var(--primary);
+  }
+  
+  .bg-theme-primary-hover {
+    background-color: var(--primary-hover);
+  }
+  
+  .bg-theme-secondary {
+    background-color: var(--secondary);
+  }
+  
+  .bg-theme-muted {
+    background-color: var(--muted);
+  }
+  
+  .bg-theme-input {
+    background-color: var(--input);
+  }
+  
+  .text-theme-foreground {
+    color: var(--foreground);
+  }
+  
+  .text-theme-card-foreground {
+    color: var(--card-foreground);
+  }
+  
+  .text-theme-primary-foreground {
+    color: var(--primary-foreground);
+  }
+  
+  .text-theme-secondary-foreground {
+    color: var(--secondary-foreground);
+  }
+  
+  .text-theme-muted-foreground {
+    color: var(--muted-foreground);
+  }
+  
+  .text-theme-primary {
+    color: var(--primary);
+  }
+  
+  .text-theme-accent {
+    color: var(--accent);
+  }
+  
+  .text-theme-success {
+    color: var(--success);
+  }
+  
+  .border-theme-border {
+    border-color: var(--border);
+  }
+  
+  .ring-theme-ring {
+    --tw-ring-color: var(--ring);
+  }
+  
+  .hover\:bg-theme-card-hover:hover {
+    background-color: var(--card-hover);
+  }
+  
+  .hover\:bg-theme-primary-hover:hover {
+    background-color: var(--primary-hover);
+  }
+}
